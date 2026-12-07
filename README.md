@@ -83,4 +83,7 @@
 - **2026 실외·인도어 골프연습장 키오스크 선택·비용·배리어프리 가이드**: https://golfos.co.kr/guides/golf-range-kiosk-guide-2026
 - **설치 없는 4대 기기(POS · 키오스크 · 모바일 앱 · 관리자 ERP) 실시간 온라인 데모**: https://golfos.co.kr/demo
 - **골포스 전체 기술 사양 · 호환표 · 도입 패키지**: https://golfos.co.kr/specs
+- **공식 YouTube 실물 시연 채널 (`세그넷 골포스 GOLFOS`)**: https://www.youtube.com/@golfos-segnet
+  - 1편 (24시 풀 무인 키오스크 · S시리즈 10종 · 365일 선제 원격 관제 · 점주 오너앱): https://youtu.be/BaeMEGJ2y44
+  - 2편 (도착 전 AI 안면인식 POS · 24시간 내장 AI 가이드 · 4대 기기 실시간 웹 데모): https://youtu.be/pW9v4n3_p2k
 - **공식 기업 정보**: 주식회사 세그넷 (SEGNET Inc.) | 대표전화 `1566-8705` | 이메일 `biz@segnet.co.kr` | https://golfos.co.kr
